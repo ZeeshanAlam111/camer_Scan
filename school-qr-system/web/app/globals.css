@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-feature-settings: "tnum" 1;
+}
+
+/* Subtle ledger-line texture behind the sidebar — evokes a physical school
+   registry book without being decorative for its own sake. */
+.ledger-header {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 27px,
+    rgba(29, 53, 87, 0.06) 28px
+  );
+}
+
+:focus-visible {
+  outline: 2px solid #1d3557;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

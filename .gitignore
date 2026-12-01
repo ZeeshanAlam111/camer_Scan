@@ -1,0 +1,53 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+service-account.json
+*-service-account*.json
+*serviceaccount*.json
+*-firebase-adminsdk-*.json
+credentials.json
+*credentials*.pem
+*.pem
+*.key
+*.p12
+*.pfx
+
+# JavaScript dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Python environments and generated files
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases, runtime media, and logs
+*.sqlite
+*.sqlite3
+*.db
+**/express-server/frames/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Firebase local state and debug output
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+pubsub-debug.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

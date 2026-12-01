@@ -1,0 +1,9 @@
+{
+  "name": "school-qr-system-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-off admin/setup scripts. Run with GOOGLE_APPLICATION_CREDENTIALS pointing at a Firebase service account key.",
+  "dependencies": {
+    "firebase-admin": "^12.1.0"
+  }
+}
